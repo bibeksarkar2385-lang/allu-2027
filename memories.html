@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#39243f" />
+    <meta name="description" content="A slow little movie of our 2026 memories, made for Allu." />
+    <title>Our 2026 Memory Movie — For Allu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="memories.css" />
+    <script src="javascript.js" defer></script>
+  </head>
+  <body class="memory-movie-page">
+    <div class="movie-aurora" aria-hidden="true"></div>
+    <header class="movie-header">
+      <a class="back-link" href="index.html" aria-label="Back to the welcome page">← <span>For Allu</span></a>
+      <span class="movie-header-note">A LITTLE TIME CAPSULE · 2026</span>
+    </header>
+
+    <main class="movie-main">
+      <section class="slideshow-section" aria-labelledby="movie-title">
+        <div class="movie-intro">
+          <span class="eyebrow">OUR YEAR, FRAME BY FRAME</span>
+          <h1 id="movie-title">Little moments.<br /><em>One big memory.</em></h1>
+          <p>Take a breath. Let the year play back.</p>
+        </div>
+
+        <div class="film-frame">
+          <div class="film-screen" aria-live="off">
+            <img class="slideshow-photo is-active" src="" alt="" />
+            <img class="slideshow-photo" src="" alt="" />
+            <div class="film-shade" aria-hidden="true"></div>
+            <span class="film-counter" aria-live="polite"></span>
+            <div class="film-caption">
+              <span class="film-category"></span>
+              <p class="film-title"></p>
+              <span class="film-date"></span>
+            </div>
+            <span class="film-play-mark" aria-hidden="true">✦</span>
+          </div>
+          <div class="film-progress" role="progressbar" aria-label="Memory movie progress" aria-valuemin="0" aria-valuemax="28" aria-valuenow="0">
+            <span></span>
+          </div>
+        </div>
+
+        <div class="movie-controls">
+          <button class="control-button slideshow-toggle" type="button" aria-pressed="false">
+            <span aria-hidden="true">Ⅱ</span> Pause
+          </button>
+          <span class="movie-hint">A little slow-motion stroll through our camera roll</span>
+          <button class="control-button next-slide" type="button">Next memory →</button>
+          <button class="control-button show-letter" type="button">Skip to the letter ↓</button>
+        </div>
+        <p class="music-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="movie-section" id="movie-section" aria-labelledby="clip-title" hidden>
+        <div class="movie-section-inner">
+          <span class="eyebrow">A LITTLE MOVING PICTURE</span>
+          <h2 id="clip-title">Right in the middle of it all <em>❤️</em></h2>
+          <p class="clip-caption">Some memories deserve to move.</p>
+          <div class="clip-frame">
+            <video
+              class="memory-video"
+              src="assets/photos/memory-movie.mp4"
+              poster="assets/photos/WhatsApp Image 2026-12-31 at 13.29.39.jpeg"
+              controls
+              playsinline
+              preload="metadata"
+              muted
+              aria-label="Our 2026 memory video"
+            ></video>
+            <button class="clip-play" type="button" hidden>Play our little movie ▶</button>
+          </div>
+          <div class="clip-actions">
+            <button class="sound-toggle" type="button" aria-pressed="false">Turn the clip sound on ♫</button>
+            <button class="continue-movie" type="button">Continue the memories →</button>
+          </div>
+          <p class="clip-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="letter-reveal" id="letter" aria-labelledby="letter-title" hidden>
+        <article class="letter-card">
+          <div class="letter-topline">
+            <span>✦ &nbsp; a little note for you &nbsp; ✦</span>
+            <span class="letter-date">31.12.2026</span>
+          </div>
+          <div class="letter-content">
+            <span class="eyebrow">AFTER ALL THOSE LITTLE MOMENTS</span>
+            <h2 id="letter-title">A letter for <em>Allu</em></h2>
+            <p class="letter-dear handwritten">Dear Allu,</p>
+            <div class="letter-body" id="letter-body"></div>
+            <p class="letter-signoff handwritten">All my love, <span>♥</span></p>
+          </div>
+          <span class="letter-stamp" aria-hidden="true">with<br />love</span>
+        </article>
+        <section class="romantic-finale" id="finale" aria-labelledby="finale-title" hidden>
+          <span class="eyebrow">THE NEXT CHAPTER STARTS NOW</span>
+          <h2 id="finale-title">HELLO, <em>2027!</em> ❤️</h2>
+          <p>New year, same favourite person to annoy.</p>
+          <span class="finale-question handwritten">One last question…</span>
+          <p>Will you make more beautiful memories with me in 2027?</p>
+          <div class="finale-actions">
+            <button class="finale-answer" type="button">OBVIOUSLY YES! ❤️</button>
+            <button class="finale-answer finale-answer-soft" type="button">DO I HAVE A CHOICE? 😂</button>
+          </div>
+          <p class="finale-message" role="status" aria-live="polite"></p>
+        </section>
+        <p class="movie-footer">Made with love, a little madness and lots of memories. For Allu. ❤️</p>
+      </section>
+    </main>
+
+    <aside class="music-dock" aria-label="Music player">
+      <p class="dock-eyebrow">NOW PLAYING</p>
+      <p class="dock-title" id="music-title" aria-live="polite">Bougainvillea · Achurjya Borpatra</p>
+      <div class="dock-controls">
+        <button class="dock-control music-play" type="button" aria-label="Play music">Play</button>
+        <button class="dock-control music-mute" type="button" aria-pressed="false">Mute</button>
+      </div>
+      <p class="music-feedback" id="music-feedback" role="status" aria-live="polite">Playing the MP3s from assets/audio when available.</p>
+    </aside>
+    <audio id="track-bougainvillea" src="assets/audio/WhatsApp%20Audio%202026-12-31%20at%2014.42.09.mp3" preload="none" loop></audio>
+    <audio id="track-ishq" src="assets/audio/Ishq%20Hai%20-%20Anurag%20Saikia%20(youtube).mp3" preload="none" loop></audio>
+  </body>
+</html>
